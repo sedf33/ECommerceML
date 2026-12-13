@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+.vs/
+bin/
+obj/
+.idea/
+.vscode/
+
+*.user
+*.suo
+
+ECommerceML.sql
